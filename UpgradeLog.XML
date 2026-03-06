@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="aps_web">
+</Property><Property Name="Solution File" Value="C:\PERSAL\aps_web\aps_web.sln">
+</Property><Property Name="User Options File" Value="C:\PERSAL\aps_web\aps_web.suo">
+</Property><Property Name="Date" Value="Monday, October 24, 2011">
+</Property><Property Name="Time" Value="16:15 PM">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="aps_web.sln" Description="File successfully backed up as C:\PERSAL\aps_web\Backup\aps_web.sln">
+</Event><Event ErrorLevel="0" Project="" Source="aps_web.suo" Description="File successfully backed up as C:\PERSAL\aps_web\Backup\aps_web.suo">
+</Event><Event ErrorLevel="1" Project="aps_web" Source="..\aps_web" Description="Warning: The project file is being backed up to a relative path that differs from the original solution relative path.  The difference in folder hierarchy may create problems in opening or building the backed up solution and project.">
+</Event><Event ErrorLevel="0" Project="" Source="aps_web.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="aps_web.sln" Description="Converted">
+</Event></UpgradeLog>
